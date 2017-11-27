@@ -15,6 +15,7 @@ Allen Suroviy
 "
 ИМЕНА НА БУКВУ «B»
 "
+Barone_Bauch
 Bendy_Armado
 Benito Golovorez
 Bogdan Yamaguchi
@@ -51,6 +52,7 @@ Eddie Keyzer
 "
 ИМЕНА НА БУКВУ «F»
 "
+Faust_Blackhall
 Flaik Agasto
 Federico Methodical
 Faust Blackhall
@@ -198,3 +200,6 @@ Yan Kalevich
 "
 ИМЕНА НА БУКВУ «Z»
 "
+
+
+
