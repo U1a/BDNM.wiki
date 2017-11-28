@@ -1,6 +1,5 @@
 
 
-
 Имя нарушителя 
 Alexey_Repaer
 Ahmed_Ramazanov
@@ -207,7 +206,6 @@ Julique_Mc.Tokio
 Julique_Mc.Tokio
 Joe_Montero
 Jon_Montero
-James_Stark
 K-k
 Kabal_Aipert
 Karim Neo
