@@ -3,8 +3,8 @@
 Имя нарушителя 
 Alexey_Repaer
 Ahmed_Ramazanov
-Aleksandr Versetti (Aleksandr Alpert)
-Aleksandr Wesker
+Aleksandr_Versetti (Aleksandr Alpert)
+Aleksandr_Wesker
 Aleksandr_Cool
 Aleksandr_Corleone
 Aleksandr_Semenov
@@ -20,12 +20,12 @@ Alik_Esenkin
 Alinka_Malkin
 Alisha_Hailey (Christopher_Smalls)
 Allen_Iverson
-Andre De Marselle
+Andre_De.Marselle
 Andreas_Gross
 Andrei_Levitzkij
 Andrei_Shiryaev
 Andrey_Demp
-Andry Eckobar
+Andry_Eckobar
 Angel_Gotti
 Anjik_Homie
 Anthony_Scarfano
@@ -45,15 +45,15 @@ Artur_Failovich
 Aslan_Tomares
 Artem_Bananovich
 B-b
-Barrie Mendes
+Barrie_Mendes
 Bart_Simson
 Ben_Lee
 Ben_Olivero
-Benitez Hatte
+Benitez_Hatte
 Benito_Meextape
 Benjik_White
 Benzo_Shakur
-Billy Beatty
+Billy_Beatty
 Black_Claimore
 Bob_Black
 Bob_Yasuda
@@ -65,7 +65,7 @@ Bonya_Silver
 Bizak_Walther
 C-c
 Сastello_Versetti
-Cepega Brain
+Cepega_Brain
 Cesc_Gross
 Charley_Wanted
 Charlie_Rockefeller
@@ -76,8 +76,8 @@ Collin_Macalister
 Conor_Hugo
 Conor_Walther
 Cosmos_Vinchete
-Cracker De Marselle
-Cris West
+Cracker_De.Marselle
+Cris_West
 Cruz_Chedo
 D-d
 Dacio_Traiano
@@ -120,7 +120,7 @@ Doc_Tich
 Docto_Carver
 Domingo_Gioveze
 Dominic_Boo
-Donald Trump
+Donald_Trump
 Donald_Rish
 Draco_Arn
 Dwayne_Stanley
@@ -132,7 +132,7 @@ Edwards_Reynold
 Egor_Constantine
 Egorka_Camapckuu
 Emak_Homie
-Eq Mars
+Eq_Mars
 Equellz_Swayze
 Eqzoo_Tenpeny
 Eric_Davidich
@@ -143,7 +143,7 @@ Evgeniy_Rozkov
 Ezquello_Obey
 F-f
 Fatezi_Happy
-Felicia Zero
+Felicia_Zero
 Felix_Stracci
 Fernado_Thomasino (Nicholas_Legendary)
 Fernuk_Cruger
@@ -154,7 +154,7 @@ Francisco_Diakonia
 Fred_Falcone
 G-g
 Genadiy_Zaremba 
-Gosha Sedusov
+Gosha_Sedusov
 Gospodin_Sauron
 H-h
 Haidar_McDaniels
@@ -178,7 +178,7 @@ Ivan_Korovodoev
 Ivan_Vendetta
 Ivan_Xitrov
 J-j
-Jack Bild
+Jack_Bild
 Jack_Watson
 Jack_Wolf
 Jacques_Webster
@@ -221,7 +221,7 @@ King_Anderson
 Kirill_Flame
 Kirillka_Ivanov
 Kirywa_Lichinous
-Koke Legeon
+Koke_Legeon
 Kolya_Udav 
 Kost_Oganes
 Kostyan_Sergeev
@@ -237,9 +237,9 @@ Leoney_DelRey
 Leslie Attacker
 Lil_Rose
 Lincoln_Rover
-Logan Anarchy
-Logan Nostra
-Logan Tich
+Logan_Anarchy
+Logan_Nostra
+Logan_Tich
 Lonee_Beatty
 Long_Way
 Lorenzo_Ramirez
@@ -255,11 +255,11 @@ Maksim_Dolgopolik
 Maksim_Kalashnikov
 Malcolm_Merlyn
 Mandarin_Viktorovich
-Marco Giotte
+Marco_Giotte
 Marian_Tomas
 Marina_Akinfeeva
 Marinka_Rosetti (Allfredo_Bonatty)
-Mario Gould
+Mario_Gould
 Mark_Quinside(Ender_Coross)
 Mark_Teapot
 Mark_Tenney
@@ -267,7 +267,7 @@ Marley_Kennedy
 Marley_Migos
 Marrone_Rose(Salvatore_Boo)
 Marsello_Suroviy
-Mishka Happy
+Mishka_Happy
 Martin_Kuchinskiy
 Martin_Macknife (Vladik_Tokio)
 Martin_Profaci
@@ -284,9 +284,9 @@ Mezza_Miqzzo (Emanuele_Gioveze)
 Micky_Oldway (Alvaro_Corleone)
 Mike_Camapckuu
 Mike_Garcia
-Mikel Mongano
+Mikel_Mongano
 Miki_Mause
-Mikky Black
+Mikky_Black
 Misha_Avgan
 Misha_Patsai
 Mishka_Ganster
@@ -319,7 +319,7 @@ O-o
 Oleg_Vasilev
 Oliver_Westley
 Orest_Terebuh
-Oshea Jackson
+Oshea_Jackson
 Owen_Moore
 P-p
 Pablo_Eckobar
@@ -329,19 +329,19 @@ Paul_Corleone
 Pavel_Vendetta
 Peter_Velickiy
 Petro_Bazuka (Andrey_Mcgrady) 
-Pett Rapsody
+Pett_Rapsody
 Petya_Pupkin
-Pikachu Pokemon
+Pikachu_Pokemon
 Pharaoh_Later
-Pit Olivero
+Pit_Olivero
 Portgas_D.Ace (Cases_Eccles)
-Prince Rapsody
+Prince_Rapsody
 Pulka_Canobez
 Quix_Expro(Olejka_Makedonskiy)
 R-r
 Romka_Tropicheskiy
 Rabbit_Tick
-Rachel Tenney
+Rachel_Tenney
 Radik_Milton(Radik_Corleone)
 Ravil_Gold
 Rezan_Gold
@@ -352,7 +352,7 @@ Richard_Thompson
 Riki_Tus
 Robert_Martinelli
 Rodrigo_Empire
-Roma Kuzmin
+Roma_Kuzmin
 Roman_Randlman
 Roy_Jones
 Ruslan_Stikhin
@@ -373,7 +373,7 @@ Sanek_Rull
 Santi_Pak(Dragonaid_Lev)
 Santiago_Alpert
 Sasha_Simonov
-Scroge Delope
+Scroge_Delope
 Semen_Baskil
 Serega_Suroviy
 Seregant_Santory
@@ -385,9 +385,9 @@ Sergey_Iron
 Sergey_Zavert
 Sergio_Versetti
 Set_Zag(Aleksey_Rodman)
-Sheva Sis
+Sheva_Sis
 Shprott_Tenpeny
-Sidney Gioveze
+Sidney_Gioveze
 Slavik_Carbone
 Snoopy_Giotte
 Sokisukf_Rodman (Denisik_Drave)
@@ -399,23 +399,23 @@ Steven_Ramsey
 Stick_Nettwix
 Svob_Neymar
 T-t
-Tagir Kadyrov
+Tagir_Kadyrov
 Takeda_Suomi
 Takeshi_Kawasaki
 Tamlier_Gray
 Taron_Badoian
 Taylo_Happy
-Tema Miami
+Tema_Miami
 Tema_Darling (Nikita_Manager)
 Tema_Demp
 Tema_Galante
 Tema_Virus
-Tempo Swayze
+Tempo_Swayze
 Thomas_Bishop
 Thomas_Gray
 Tim_Tikonov
 Tima_Romanyuk
-Timko Hawk
+Timko-Hawk
 Timoska_House
 Tom_Capone
 Tom_Fisher
@@ -425,7 +425,7 @@ Tonny_Mondeo
 Tony_Dred
 Tony_Wicked (Atosab_Diablo)
 Tostij_Makarios (Antoshka_Expro)
-Travis Cruger
+Travis_Cruger
 Travis_Hugo
 Trey_Makaveli
 Tsunayoshi_Yadzuma
@@ -434,12 +434,12 @@ U-u
 V-v
 Vladislav_Boss
 Vladislav_Crisp
-Vadik Suroviy
+Vadik_Suroviy
 Vadim_Mc.Tokio
 Vadim_Vihnep
 Valdislav_Turemckij
 Valera_Zemtsov
-Valeriy Karpenko
+Valeriy_Karpenko
 Valter_Carter (Set Ronalds)
 Vania_Miron
 Vansik_Doprowe (Jetix_Twix)
@@ -447,7 +447,7 @@ Vanuxa_Thompson
 Vasco_Alvarez
 Viktor_Carver
 Viktor_Tumanov
-Viktoriya Kaba
+Viktoriya_Kaba
 Vincenzo_Corleone
 Vitalik_Nik
 Vitya_Mackenzi(Victor Utaku)
@@ -474,5 +474,5 @@ Y-y
 Yalil_Tacker
 Young_Smile
 Yrio_Evans
-Yura Merkel 
+Yura_Merkel 
 Yura_Pivcaev
