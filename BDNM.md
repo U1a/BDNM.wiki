@@ -4,168 +4,171 @@
 "
 ИМЕНА НА БУКВУ «А»
 "
-Andrey_Magma
-Andrew_Miller
-Anastasiya_Mackelly
-Alexandr_Berkut
-Andrew_Moclaud
-Antoshka_Chaser
+Andrey Magma
+Andrew Miller
+Anastasiya Mackelly
+Alexandr Berkut
+Andrew Moclaud
+Antoshka Chaser
 Alekseu_Maksimov
-Allen_Suroviy
+Arnold Metternix
+Allen Suroviy
 "
 ИМЕНА НА БУКВУ «B»
 "
 Barone_Bauch
 Bendy_Armado
-Benito_Golovorez
-Bogdan_Yamaguchi
-Bender_Bending
-Rave_Blade
+Benito Golovorez
+Bogdan Yamaguchi
+Bender Bending
+Rave Blade
 Barone_Bauch
-Basary_Larsen
+Bahty_Montero
+Basary Larsen
 "
 ИМЕНА НА БУКВУ «C»
 "
-Cyclone_Gioveze
-Crack_Golovorez
-Cody_Shakur
-Corso_Dodgers
+Cyclone Gioveze
+Crack Golovorez
+Cody Shakur
+Corso Dodgers
 "
 ИМЕНА НА БУКВУ «D»
 "
-Dino_Sanchez
-Denis_Freeman
-Denis_Asankin
-Denis_Agapov
-Deccoz_Force
+Dino Sanchez
+Denis Freeman
+Denis Asankin
+Denis Agapov
+Deccoz Force
 Demiwe_Deputy
-Deniska_Marrey
+Deniska Marrey
 "
 ИМЕНА НА БУКВУ «E»
 "
-Evgeniy_Gotti
-Esso_Dipsize
-Eduardo_El.Tang
-Evgen_Lebedev
-Enjoy_Yamaguchi
-Eddie_Keyzer
+Evgeniy Gotti
+Esso Dipsize
+Eduardo El Tang
+Evgen Lebedev
+Enjoy Yamaguchi
+Eddie Keyzer
 "
 ИМЕНА НА БУКВУ «F»
 "
 Faust_Blackhall
-Flaik_Agasto
-Federico_Methodical
-Faust_Blackhall
-Freddy_Cruger
-Festt_Avalanche
-Fill_Gold
+Flaik Agasto
+Federico Methodical
+Faust Blackhall
+Freddy Cruger
+Festt Avalanche
+Fill Gold
 "
 ИМЕНА НА БУКВУ «G»
 "
-Gangster_Crestly
-Gevorg_Lucciano
+Gangster Crestly
+Gevorg Lucciano
 "
 ИМЕНА НА БУКВУ «H»
 "
-Henry_Moreno
-Hops_Boo
+Henry Moreno
+Hops Boo
 "
 ИМЕНА НА БУКВУ «I»
 "
-Ice_Man
-Immo_Suroviy
+Ice Man
+Immo Suroviy
 "
 ИМЕНА НА БУКВУ «J»
 "
-Joe_Montero
-James_Tang
-John_Walther
-
+Joe Montero
+James Tang
+John Walther
+James Stark
 Jonh_Walther
-Jet_Rose
+Jet Rose
 "
 ИМЕНА НА БУКВУ «K»
 "
-Keffy_Exett
-Koen_Darling
-Kello_Macknife
-Kasper_Salvatrucha
-Kostya_Neymar
-Kolya_Rastorguev
-Kirill_Tayson
-Kanat_Jonoss
+Keffy Exett
+Koen Darling
+Kello Macknife
+Kasper Salvatrucha
+Kostya Neymar
+Kolya Rastorguev
+Kirill Tayson
+Kanat Jonoss
 "
 ИМЕНА НА БУКВУ «L»
 "
-Leo_Jostkiy
-Luca_Martino
-Lewis_Flow
+Leo Jostkiy
+Luca Martino
+Lewis Flow
 "
 ИМЕНА НА БУКВУ «M»
 "
-Msr.Anutka_Versetti
-Maks_Elov
-Martinio_Price
-Mike_Gioveze
-Martin_Oldfield
-Maksim_Rudevich
-Matthew_Barrett
-Maks_Hilton
-Marki_Hilton
-Misha_Crisp
+Msr Anutka Versetti
+Matteo Blood
+Maks Elov
+Martinio Price
+Mike Gioveze
+Martin Oldfield
+Maksim Rudevich
+Matthew Barrett
+Maks Hilton
+Marki Hilton
+Misha Crisp
 "
 ИМЕНА НА БУКВУ «N»
 "
-Nike_Yamaguchi
-Nico_Picaso
-Nikes_Happy
+Nike Yamaguchi
+Nico Picaso
+Nikes Happy
 "
 ИМЕНА НА БУКВУ «O»
 "
-Oswald_Hensley
+Oswald Hensley
 
 "
 ИМЕНА НА БУКВУ «P»
 "
-Prince_Creator
-Prince_Killaura
-Pacan_Vor
+Prince Creator
+Prince Killaura
+Pacan Vor
 "
 ИМЕНА НА БУКВУ «Q»
 "
-Qunqle_Questa
+Qunqle Questa
 
 "
 ИМЕНА НА БУКВУ «R»
 "
 Rocky_Balbroa
-Rocket_Gross
-Rey_Wallace
-Rusak_Gold
-Ryan_Versetti
-Rocky_Thiese
-Roka_Kazo
-Raichu_Ybica
-Roy_Boo
-Richard_Ecje
-Ryoss_Creator
+Rocket Gross
+Rey Wallace
+Rusak Gold
+Ryan Versetti
+Rocky Thiese
+Roka Kazo
+Raichu Ybica
+Roy Boo
+Richard Ecje
+Ryoss Creator
 "
 ИМЕНА НА БУКВУ «S»
 "
-Serega_Gold
-Suez_Tenpeny
-Serj_Jersey
-Sparky_Respected
-Sir_William
-Soulja_Attacker 
+Serega Gold
+Suez Tenpeny
+Serj Jersey
+Sparky Respected
+Sir William
+Soulja Attacker 
 "
 ИМЕНА НА БУКВУ «T»
 "
-Tom_Wilsons
-Tony_Pack
-Trevor_Dominquez
+Tom Wilsons
+Tony Pack
+Trevor Dominquez
 Trezz_Metternix
-Taras_Zelenetsk
+Taras Zelenetsk
 "
 ИМЕНА НА БУКВУ «U»
 "
@@ -175,15 +178,15 @@ Taras_Zelenetsk
 "
 ИМЕНА НА БУКВУ «V»
 "
-Van_Golovorez
-Vitalik_Kabakov
-Vovan_Romanov
+Van Golovorez
+Vitalik Kabakov
+Vovan Romanov
 Vitek_Xones
 
 "
 ИМЕНА НА БУКВУ «W»
 "
-William_Darling
+William Darling
 
 
 "
@@ -194,7 +197,7 @@ William_Darling
 "
 ИМЕНА НА БУКВУ «Y»
 "
-Yan_Kalevich
+Yan Kalevich
 
 
 "
